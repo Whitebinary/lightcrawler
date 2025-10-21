@@ -1,0 +1,368 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA0001 /* BuchhaltungsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0101 /* BuchhaltungsApp.swift */; };
+		BA0002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0102 /* ContentView.swift */; };
+		BA0003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0103 /* Models.swift */; };
+		BA0004 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0104 /* DashboardView.swift */; };
+		BA0005 /* EinnahmenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0105 /* EinnahmenView.swift */; };
+		BA0006 /* AusgabenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0106 /* AusgabenView.swift */; };
+		BA0007 /* VermietungView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0107 /* VermietungView.swift */; };
+		BA0008 /* InventarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0108 /* InventarView.swift */; };
+		BA0009 /* KassenbuchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0109 /* KassenbuchView.swift */; };
+		BA0010 /* EUERView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0110 /* EUERView.swift */; };
+		BA0011 /* UStVAView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0111 /* UStVAView.swift */; };
+		BA0012 /* PrivatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0112 /* PrivatView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BA0100 /* BuchhaltungsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BuchhaltungsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA0101 /* BuchhaltungsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuchhaltungsApp.swift; sourceTree = "<group>"; };
+		BA0102 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BA0103 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BA0104 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		BA0105 /* EinnahmenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EinnahmenView.swift; sourceTree = "<group>"; };
+		BA0106 /* AusgabenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AusgabenView.swift; sourceTree = "<group>"; };
+		BA0107 /* VermietungView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VermietungView.swift; sourceTree = "<group>"; };
+		BA0108 /* InventarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventarView.swift; sourceTree = "<group>"; };
+		BA0109 /* KassenbuchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KassenbuchView.swift; sourceTree = "<group>"; };
+		BA0110 /* EUERView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EUERView.swift; sourceTree = "<group>"; };
+		BA0111 /* UStVAView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UStVAView.swift; sourceTree = "<group>"; };
+		BA0112 /* PrivatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivatView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BA0200 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BA0300 = {
+			isa = PBXGroup;
+			children = (
+				BA0301 /* BuchhaltungsApp */,
+				BA0302 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BA0301 /* BuchhaltungsApp */ = {
+			isa = PBXGroup;
+			children = (
+				BA0101 /* BuchhaltungsApp.swift */,
+				BA0102 /* ContentView.swift */,
+				BA0103 /* Models.swift */,
+				BA0104 /* DashboardView.swift */,
+				BA0105 /* EinnahmenView.swift */,
+				BA0106 /* AusgabenView.swift */,
+				BA0107 /* VermietungView.swift */,
+				BA0108 /* InventarView.swift */,
+				BA0109 /* KassenbuchView.swift */,
+				BA0110 /* EUERView.swift */,
+				BA0111 /* UStVAView.swift */,
+				BA0112 /* PrivatView.swift */,
+			);
+			path = BuchhaltungsApp;
+			sourceTree = "<group>";
+		};
+		BA0302 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BA0100 /* BuchhaltungsApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BA0400 /* BuchhaltungsApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BA0500 /* Build configuration list for PBXNativeTarget "BuchhaltungsApp" */;
+			buildPhases = (
+				BA0401 /* Sources */,
+				BA0200 /* Frameworks */,
+				BA0402 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BuchhaltungsApp;
+			productName = BuchhaltungsApp;
+			productReference = BA0100 /* BuchhaltungsApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BA0600 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BA0400 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = BA0601 /* Build configuration list for PBXProject "BuchhaltungsApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				de,
+				Base,
+			);
+			mainGroup = BA0300;
+			productRefGroup = BA0302 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BA0400 /* BuchhaltungsApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BA0402 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BA0401 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0001 /* BuchhaltungsApp.swift in Sources */,
+				BA0002 /* ContentView.swift in Sources */,
+				BA0003 /* Models.swift in Sources */,
+				BA0004 /* DashboardView.swift in Sources */,
+				BA0005 /* EinnahmenView.swift in Sources */,
+				BA0006 /* AusgabenView.swift in Sources */,
+				BA0007 /* VermietungView.swift in Sources */,
+				BA0008 /* InventarView.swift in Sources */,
+				BA0009 /* KassenbuchView.swift in Sources */,
+				BA0010 /* EUERView.swift in Sources */,
+				BA0011 /* UStVAView.swift in Sources */,
+				BA0012 /* PrivatView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BA0700 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BA0701 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BA0702 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BuchhaltungsApp/BuchhaltungsApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Buchhaltung;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.buchhaltung.BuchhaltungsApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BA0703 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BuchhaltungsApp/BuchhaltungsApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Buchhaltung;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.buchhaltung.BuchhaltungsApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BA0500 /* Build configuration list for PBXNativeTarget "BuchhaltungsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0702 /* Debug */,
+				BA0703 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BA0601 /* Build configuration list for PBXProject "BuchhaltungsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0700 /* Debug */,
+				BA0701 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BA0600 /* Project object */;
+}
